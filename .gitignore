@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+
+# macOS noise
+.DS_Store
+
+# Whisper model (large; downloaded, not tracked)
+models/*.bin
+
+# User-created job file (not part of the repo — see README)
+inputs.yml
+
+# Input video (user-supplied, not part of the repo)
+meeting_recording.mp4
+
+# Per-run output directory
+out/
